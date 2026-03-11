@@ -1,0 +1,72 @@
+Function:-  It is name given to memory block where a set of instruction 
+            are stored which are capable of performing a particular task.
+
+
+Importance of function:-
+
+        1. Using function we can reduce the number of instruction
+        2. we can re-use the code for N number of time
+        3. with the help of function we can increase the efficience of the code
+    
+
+
+Types of function:-
+
+
+    1. In-built function:- The function which are predefine by the developers 
+                            we can access it but we can not modify it.
+
+
+                            (i)Utility Function:- It is used for every datatype/common for more than one datatype
+                                                    ex:- id(),type(),bool()
+            
+
+
+            ## Inbuilt function of string :- 
+                        
+                        JOIN:- join method is used to combine values from the collection in the format of string.
+
+                        reverse():- it is used to reverse the list     var.reverse()
+
+                        list should be homogenous only for sort
+
+
+
+
+                    #set in built Function:-
+
+                                    intersection:- it is used to get common value from two set
+                                    difference :- it is used to diffent value from two set
+                                     
+
+
+        2. user defined function:-  The type of function which is created by the user based on requirement
+                                     are called as user defined function
+
+                            syntax:-  def fname(args):
+                                            s.b.
+                                            return value
+                                      fname()
+
+                                
+                                    
+                                
+
+
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
