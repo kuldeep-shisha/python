@@ -1,0 +1,4 @@
+it is dynamical language 
+ it is interpreted language 
+ it is simple and easy language 
+ it is high-level language
