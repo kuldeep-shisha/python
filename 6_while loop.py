@@ -24,6 +24,7 @@
     #     print(a[i])
     #     i+=2
 
+
 # #* wp to string to reverse string
 # a=input('enter string:')
 # n=''

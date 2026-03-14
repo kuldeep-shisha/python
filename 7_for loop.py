@@ -64,20 +64,23 @@
     # print(a)
  
 
-    #* #find & print the sum of odd digit & the sum of even digits of the given number
+#* #find & print the sum of odd digit & the sum of even digits of the given number
+# def total(a):
+#     # a=int(input('enter number'))
+#     odd=0
+#     even=0
+#     for i in str(a):
+#         digit=int(i)
+#         if digit%2==0:
+#             even=even+digit
+#         else:
+#             odd=odd+digit
 
-    # a=int(input('enter number'))
-    # odd=0
-    # even=0
-    # for i in str(a):
-    #     digit=int(i)
-    #     if digit%2==0:
-    #         even=even+digit
-    #     else:
-    #         odd=odd+digit
+#     print('sum of even digit:',even)
+#     print('sum of odd: ',odd)
 
-    # print('sum of even digit:',even)
-    # print('sum of odd: ',odd)
+# total(455)
+
 
 
 ##*print fibonacci series upto n
@@ -139,7 +142,7 @@
         
         
 #~ split():-  It is used to split the string on the basic of space
-#*------------------------------------
+#*----------------------------------------------------------------
 # s='example on for loop'
 # a=''
 # for i in range(0,len(s)):
