@@ -24,8 +24,38 @@
 
 
 #! ugly number
-a=6
-for i in [2,3,5]:
-    if a%i==0:
-        a=a//i
+# a=6
+# for i in [2,3,5]:
+#     if a%i==0:
+#         a=a//i
     
+
+
+# def twoSum(self, nums, target):
+#         for i in range(len(nums)):
+#             for j in range(i,len(nums)):
+                               
+
+# sum of digits.
+# a=12
+# sum=0
+# for i in str(a):
+#     sum=sum+int(i)
+# print(sum)
+    
+# 
+# a=7
+# for i in range(2,a):
+#     if a%i==0:
+#         print("its not prime")
+# else:
+#         print("its prime num")
+    
+
+a=14
+for i in range(0,a+1):
+    if (a%2==0) or (a%3==0) or (a%3==0):
+        if (a//2==0) or (a//3==0) or (a//5==0):
+            print("its not ugly number")
+else:
+    print("its ugly")
