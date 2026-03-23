@@ -78,16 +78,20 @@
 #* create a decorator that returns only positive result inrespective of the output
 
 
-def positve(func):
-    def wrapper(*args,**kwargs):
-        result=func(*args,**kwargs)
-        return abs(result)
-    return wrapper
+# def positve(func):
+#     def wrapper(*args,**kwargs):
+#         result=func(*args,**kwargs)
+#         return abs(result)
+#     return wrapper
 
-@positve
-def num(a):
-    print(a)
-num(-10)
+# @positve
+# def num(a):
+#     print(a)
+# num(-10)
+
+
+
+
 
 
 

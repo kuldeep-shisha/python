@@ -428,7 +428,7 @@
 
 
 # #11. write a 92
-# ['Totlashet', 'Shyam']
+    # ['Totlashet', 'Shyam']
 
 #* #marks={'Anuradha':85,'Baburao':90,'Totlashet':92,'Shyam':92}
 # marks={'Anuradha':85,'Baburao':90,'Totlashet':92,'Shyam':92}
