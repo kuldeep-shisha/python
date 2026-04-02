@@ -17,6 +17,7 @@
 
 
 #! merge 2 file   
+
 # with open('file1.txt','r') as f1 ,  open('file2.txt','r') as f2 ,  open('merge.txt','w') as merge:
 #     data1=f1.readlines()
 #     data2=f2.readlines()
@@ -27,7 +28,7 @@
 
 
 
-#!    r+
+#!    r+ 
 
 # with open('file1.txt','r+') as f1:
 #     data1=f1.readlines()
@@ -38,7 +39,7 @@
 
 
 
-#! 'w+' :-
+#! 'w+' :- 
 
 # with open ('feature.txt','w+') as cursor:
 #     cursor.writelines('it is dynamical language \n it is interpreted language \n it is simple and easy language \n it is high-level language')
@@ -49,8 +50,12 @@
 #     print(cursor.tell())
 #     print(cursor.read())
 
+
 import csv
 with open('data.csv','w')as var:
     C=csv.writer(var)
     C.writerow(['sname','sid'])
     C.writerows(['rahul',457])
+
+
+

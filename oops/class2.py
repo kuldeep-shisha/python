@@ -13,3 +13,4 @@ s2.COURSE='BSC'
 
 print(s1.NAME,s1.COURSE)
 print(s2.NAME,s2.COURSE)
+

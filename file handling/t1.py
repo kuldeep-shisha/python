@@ -20,8 +20,12 @@
 
 def display():
     with open('product.csv','r') as var:
+        pass
         
 
+
+
+#! 
 
 
 

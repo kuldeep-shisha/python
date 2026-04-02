@@ -29,6 +29,9 @@
 
 
 
+
+
+
 #! create a class vehicle which is abstract class and implement a abstract method that is type of vehicle inside
 #! itself also create two sub classes car and truck which the implement the abstract method it own way 
 

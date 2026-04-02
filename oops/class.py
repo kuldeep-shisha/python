@@ -28,7 +28,7 @@ s1=Qspiders()
 
 # print(Qspiders.branch,Qspiders.timing,Qspiders.no_of_class)
 
-# Qspiders.timing='10 to 9' #! using class name
+# Qspiders.timing='10 to 9' #! using class name 
 
 # print(Qspiders.branch,Qspiders.timing,Qspiders.no_of_class)
 # print(s1.branch,s1.timing,s1.no_of_class)

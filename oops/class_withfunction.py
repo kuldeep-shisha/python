@@ -65,7 +65,10 @@
     #& self -->Stores the object address
 
 
-#! syntax:-
+
+
+
+#! syntax:-  
 
 #^class cname:
 #^      def __init__(self,val1,val2,...valN):

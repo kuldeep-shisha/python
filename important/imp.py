@@ -36,3 +36,33 @@
     # print(out)
 
 
+#!           
+
+# x=-120
+# rev=0
+# while x>0:
+#     rev=rev*10+(x%10)
+#     x=x//10
+# print(rev)
+
+
+
+
+# st=453
+# sum=0
+# while st>0:
+#     ld=st%10
+#     sum=sum*10+ld
+#     st=st//10
+# print(sum)
+
+
+#! anagram string 
+
+# s='silent'
+# l='listen'
+# print(sorted(l)==sorted(s)) 
+
+
+
+

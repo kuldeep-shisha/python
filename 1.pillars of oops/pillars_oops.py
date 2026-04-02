@@ -10,7 +10,8 @@
 
 
 
-#! 1. Inheritance :-
+
+#! 1. Inheritance :- 
                   #^ Inheriting the properties from one class into another class is called as inheristance
 
 
@@ -111,7 +112,8 @@
 #! create a class resume 1 which consist of name, percentage, school name as object member and then create another class resume 2 
 #! which inherit the properties from resum 1 and along with that have twelth percentage and college name as object member and 
 #! then create another class resume 3 which inherit resume 2 class and consist of additional degree college and degree percentage
-#! as object member
+#! as object member 
+ 
     
 # class resume1():
 #     def __init__(self,name,percentage,school_name):
@@ -166,7 +168,7 @@
 
 
 
-#! multiple inheritance :-
+#! multiple inheritance :- 
 
 #^ Inherinting the properties from multiple parent class to single child class is called as multiple inheritance
 
@@ -185,14 +187,14 @@
 # print(D.property1)
 # print(D.property2)
 
-#! print(D.mro())    class D(A,B,C):
+#! print(D.mro())    class D(A,B,C): 
 #~[<class '__main__.D'>, , ]
 #~ <class '__main__.A'>
 #~ <class '__main__.B'>
 #~, <class '__main__.C'>,
 #~ <class 'object'>
 
-#! print(D.MRO()) class D(B,A,C)
+#! print(D.MRO()) class D(B,A,C) 
 #~[<class '__main__.D'>, , ]
 #~ <class '__main__.B'>
 #~ <class '__main__.A'>
@@ -236,6 +238,7 @@
 
 # c1=instagram('kuldeep','800','500','400','0')
 # c1.login()
+
 
 
 

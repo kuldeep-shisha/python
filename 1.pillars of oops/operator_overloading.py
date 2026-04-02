@@ -1,16 +1,19 @@
 
-#! ADD method
-# class sample:
-#     def __init__(self,value1,value2):
-#         self.VALUE1=value1
-#         self.VALUE2=value2
-        
-#     def __add__(self, other):
-#         return self.VALUE2+other.VALUE1
+#! ADD method 
 
-# obj1=sample(10,12)
-# obj2=sample(90,80)
-# print(obj2+obj1)
+class sample:
+    def __init__(self,value1,value2):
+        self.VALUE1=value1
+        self.VALUE2=value2
+        
+    def __add__(self, other):
+        return self.VALUE2+other.VALUE1
+
+obj1=sample(10,12)
+obj2=sample(90,80) 
+print(obj2+obj1) 
+
+
 
 
 
@@ -27,6 +30,8 @@
 # obj1=sample(10,12)
 # obj2=sample(90,80)
 # print(obj2-obj1)
+
+
 
 
 

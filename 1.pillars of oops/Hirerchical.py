@@ -3,7 +3,7 @@
 
 # class Parent:
 #     M_name='hi'
-#     F_name='as'
+#     F_name='as' 
 
 # class son(Parent):
 #     name='kakashi'

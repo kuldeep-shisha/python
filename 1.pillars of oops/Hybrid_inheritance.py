@@ -1,5 +1,5 @@
 
-#! Hybrid Inheritance :- 
+#! Hybrid Inheritance :-       
 
 
 # class A:
@@ -18,7 +18,7 @@
 
 
 
-#!
+#!                                                        
 
 # class Department:
 #     D_id=10
@@ -36,7 +36,7 @@
 
 
 #! create class college which is acting as super class for department of CS and Department of IT and further class student 
-#! is child class for class IT & CS
+#! is child class for class IT & CS    
 
 
 # class College:
@@ -92,7 +92,7 @@
 
 
 #! Create a Python class called BankAccount with attributes for account number, account holder name, and balance. 
-#! Include methods to deposit money, withdraw money, and check current balance. Create a subclass called 
+#! Include methods to deposit money, withdraw money, and check current balance. Create a subclass called   
 #! SavingsAccount that adds an interest rate attribute and includes a method to apply interest to the balance. 
 
 # class Bank_account:
@@ -163,7 +163,7 @@
 
 #! Create a Python class called ElectronicsProduct with attributes for product ID, name, and price. Include 
 #! methods to apply discount and calculate final price. Create a subclass called WashingMachine that adds a 
-#! warranty period attribute and includes a method to extend the warranty period.
+#! warranty period attribute and includes a method to extend the warranty period. 
 
 # class Product:
 #     def __init__(self,p_id,p_name,p_price):

@@ -42,13 +42,13 @@
 
 
 
-class CUSTOMIZED(Exception):
-    def __init__(self, message='can not divided by zero'):
-        super().__init__(message)
-a=int(input('enter a number :'))
-b=int(input('enter a number :'))
-if b==0:
-    raise CUSTOMIZED()
-else:
-    print(a/b)
+# class CUSTOMIZED(Exception):
+#     def __init__(self, message='can not divided by zero'):
+#         super().__init__(message)
+# a=int(input('enter a number :'))
+# b=int(input('enter a number :'))
+# if b==0:
+#     raise CUSTOMIZED()
+# else:
+#     print(a/b)
 
